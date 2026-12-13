@@ -1,0 +1,154 @@
+.qw-table-wrap {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 60vh;
+  border: 1px solid #d0d7e2;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.qw-table-wrap table.widefat,
+.qw-table-wrap table.wp-list-table,
+.qw-table-wrap table {
+  min-width: 980px;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.qw-table-wrap thead th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #eef3fb;
+  box-shadow: inset 0 -1px 0 #d9e1ee;
+}
+
+.qw-table-wrap tbody tr:hover {
+  background: #f7faff;
+}
+
+.qw-table-wrap th,
+.qw-table-wrap td {
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  vertical-align: middle;
+}
+
+.qw-table-wrap input,
+.qw-table-wrap select,
+.qw-table-wrap textarea,
+.qw-table-wrap .button {
+  min-height: 44px;
+}
+
+.qw-ui-shell {
+  max-width: 1400px;
+}
+
+.qw-ui-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.qw-ui-grid--2 {
+  grid-template-columns: 1.6fr 1fr;
+}
+
+.qw-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 14px 0 18px;
+}
+
+.qw-kpi {
+  border: 1px solid #d4dced;
+  border-radius: 12px;
+  background: #fff;
+  padding: 14px;
+}
+
+.qw-kpi__label {
+  margin: 0;
+  color: #4c607d;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.qw-kpi__value {
+  margin: 8px 0 0;
+  color: #0f2f5a;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.qw-card {
+  border: 1px solid #d4dced;
+  border-radius: 12px;
+  background: #fff;
+  padding: 16px;
+}
+
+.qw-card h2,
+.qw-card h3 {
+  margin-top: 0;
+}
+
+.qw-audit-groups {
+  display: grid;
+  gap: 14px;
+}
+
+.qw-audit-group {
+  border: 1px solid #d4dced;
+  border-radius: 12px;
+  background: #fff;
+  padding: 14px;
+}
+
+.qw-audit-group h3 {
+  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.qw-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.qw-badge--critical { background: #ffe8ec; color: #b42318; }
+.qw-badge--warning { background: #fff3db; color: #b54708; }
+.qw-badge--info { background: #eef4ff; color: #1d4ed8; }
+
+@media (max-width: 900px) {
+  .qw-ui-grid--2,
+  .qw-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qw-table-wrap {
+    max-height: 58vh;
+  }
+
+  .qw-table-wrap table,
+  .qw-table-wrap table.widefat,
+  .qw-table-wrap table.wp-list-table {
+    min-width: 760px;
+    table-layout: auto;
+  }
+
+  .qw-table-wrap th,
+  .qw-table-wrap td {
+    white-space: nowrap;
+  }
+}

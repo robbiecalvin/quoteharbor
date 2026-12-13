@@ -1,0 +1,14 @@
+.rclqh-admin-wrap .rclqh-table {
+    margin-top: 16px;
+}
+.rclqh-admin-wrap .rclqh-invoice-table {
+    width: 100%;
+}
+@media print {
+    #adminmenumain,
+    #wpadminbar,
+    #wpfooter,
+    #rclqh-print-invoice {
+        display: none;
+    }
+}

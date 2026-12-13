@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;background:#f5f6f8;padding:24px;color:#111}
+				.rclqh-invoice{max-width:880px;margin:0 auto;background:#fff;border:1px solid #ddd;padding:24px}
+				.rclqh-head{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid #1d4ed8;padding-bottom:12px}
+				table{width:100%;border-collapse:collapse;margin-top:18px}
+				th,td{padding:8px;border-bottom:1px solid #e5e7eb;text-align:left}
+				.rclqh-total{font-size:20px;font-weight:700}
+				.rclqh-meta p{margin:4px 0}
+				.rclqh-actions{margin-top:24px;padding-top:16px;border-top:1px solid #e5e7eb}
+				.rclqh-btn{display:inline-block;background:#1f6ef5;color:#fff !important;text-decoration:none;padding:12px 16px;border-radius:6px;border:1px solid #1f6ef5;font-weight:600}
